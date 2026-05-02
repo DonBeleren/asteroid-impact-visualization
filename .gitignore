@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE / editor settings
+.idea/
+.vscode/
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local data and rendered output
+Data/*
+!Data/.gitkeep
+*.vti
+frame_*.png
+
+# Submission archive (regeneratable)
+dbaize.zip
